@@ -65,6 +65,45 @@ However, both policies produce substantial denied-boarding risks. Customer satis
 
 These results are based on 20,000 simulated booking seasons for each policy.
 
+## Visual Results
+
+### Optimal Overbooking Policy
+
+Comparison of expected discounted profit across different overbooking limits.
+
+![Expected Profit by Overbooking Limit](results/expected_profit_by_limit.png)
+
+### Fixed vs. Flexible Overbooking Strategy
+
+Comparison of the financial performance of fixed and flexible booking policies.
+
+![Policy Comparison](results/fixed_vs_flexible_policy.png)
+
+### Profit Distribution
+
+Monte Carlo simulation results illustrating expected profitability and financial uncertainty.
+
+![Profit Distribution](results/profit_distribution.png)
+
+### Overbooking Risk and Cost Analysis
+
+Evaluation of the trade-off between additional ticket revenue and passenger displacement costs.
+
+![Overbooking Risk and Cost](results/overbooking_risk_and_cost.png)
+
+### Denied Boarding Analysis
+
+Assessment of passenger displacement risks under alternative overbooking strategies.
+
+![Denied Boarding](results/denied_boarding.png)
+
+### Booking Trends
+
+Analysis of booking behavior over the selling period.
+
+![Booking Trends](results/booking_trends.png)
+
+
 ## My Contribution
 
 - Developed and analyzed a dynamic programming model for airline ticket pricing and overbooking.
